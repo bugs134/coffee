@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MORNING BREW — Спешелті кав'ярня | Every morning deserves a better coffee</title>
+  <meta name="description" content="MORNING BREW — преміальна міська спешелті кав'ярня. Відбірні кавові зерна, авторські напої, свіжі десерти та сніданки.">
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Перейти до основного вмісту</a>
+
+  <!-- SECTION 1: HEADER -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="site-logo" href="#hero" aria-label="MORNING BREW">
+        <svg class="logo-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M14 6.5C10.5 9.5 10.5 18.5 14 21.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M14 6.5C17.5 9.5 17.5 18.5 14 21.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">MORNING BREW</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Головна навігація" data-i18n-aria="nav.aria">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+          aria-label="Відкрити меню навігації"
+          data-i18n-aria="nav.toggleAria"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span class="menu-button-label" data-i18n="nav.menuBtn">Меню</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#hero" aria-current="page" data-i18n="nav.home">Головна</a></li>
+          <li><a href="#discover" data-i18n="nav.about">Про нас</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Меню</a></li>
+          <li><a href="#story" data-i18n="nav.story">Наша історія</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Контакти</a></li>
+          <li class="menu-cta-mobile">
+            <a class="btn btn-primary btn-sm" href="#menu" data-i18n="nav.viewMenu">Переглянути меню</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="lang-toggle"
+        id="lang-toggle"
+        aria-label="Перемкнути мову на англійську"
+      >
+        <span data-lang-code="uk" class="is-active">UA</span>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <span data-lang-code="en">EN</span>
+      </button>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#menu" data-i18n="nav.viewMenu">Переглянути меню</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 2: HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Every morning deserves a better coffee</p>
+          <h1 id="hero-title" class="hero-title" data-i18n="hero.title">Твій ідеальний ранок починається тут.</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Відчуй тепло щойно змелених зерен, оксамитову текстуру молока та спокійний ритм міської кав'ярні, створеної для твоїх найкращих ранків.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu" data-i18n="hero.ctaPrimary">Переглянути меню</a>
+            <a class="btn btn-outline-light" href="#story" data-i18n="hero.ctaSecondary">Наша історія</a>
+          </div>
+          <div class="hero-meta" aria-label="Ключові факти">
+            <div class="hero-meta-item">
+              <span class="hero-meta-value">100%</span>
+              <span class="hero-meta-label" data-i18n="hero.meta1">Спешелті арабіка</span>
+            </div>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value">07:30</span>
+              <span class="hero-meta-label" data-i18n="hero.meta2">Свіжа випічка щодня</span>
+            </div>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value">15+</span>
+              <span class="hero-meta-label" data-i18n="hero.meta3">Авторських позицій</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-coffee.jpg"
+              alt="Свіжозварена кава з лате-артом у темній керамічній чашці на теплому дерев'яному столі в променях ранкового сонця"
+              fetchpriority="high"
+              width="800"
+              height="520"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: DISCOVER OUR COFFEE -->
+    <section class="section section-cream discover" id="discover" aria-labelledby="discover-title">
+      <div class="container discover-grid">
+        <div class="discover-media reveal">
+          <div class="editorial-frame">
+            <img
+              src="assets/images/discover-coffee.jpg"
+              alt="Відібрані обсмажені кавові зерна у латунній ложці поруч із чашкою ароматного еспресо"
+              loading="lazy"
+              width="720"
+              height="540"
+            >
+          </div>
+        </div>
+
+        <div class="discover-content reveal">
+          <p class="section-kicker" data-i18n="discover.kicker">Філософія смаку</p>
+          <h2 id="discover-title" class="section-title" data-i18n="discover.title">Відкрий для себе справжню каву</h2>
+          <div class="thin-rule" aria-hidden="true"></div>
+          <p class="section-lead" data-i18n="discover.lead">
+            У MORNING BREW кожна чашка — це результат уважної роботи з фермерськими лотами, точного обсмаження та поваги до часу, який ти приділяєш собі вранці.
+          </p>
+
+          <ul class="advantages-list">
+            <li class="advantage-item">
+              <span class="advantage-number" aria-hidden="true">01</span>
+              <div class="advantage-text">
+                <h3 data-i18n="discover.adv1Title">Ретельно відібрані зерна</h3>
+                <p data-i18n="discover.adv1Desc">Співпрацюємо з локальними обсмажувальниками та обираємо сезонні лоти арабіки з чистим смаковим профілем.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="advantage-number" aria-hidden="true">02</span>
+              <div class="advantage-text">
+                <h3 data-i18n="discover.adv2Title">Професійні бариста</h3>
+                <p data-i18n="discover.adv2Desc">Наші майстри налаштовують помел та екстракцію щоранку, щоб розкрити солодкість та баланс кожного зерна.</p>
+              </div>
+            </li>
+            <li class="advantage-item">
+              <span class="advantage-number" aria-hidden="true">03</span>
+              <div class="advantage-text">
+                <h3 data-i18n="discover.adv3Title">Свіжоприготовані напої</h3>
+                <p data-i18n="discover.adv3Desc">Готуємо кожне замовлення індивідуально — від класичного еспресо до ніжних вершкових лате та сніданків.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: OUR MENU -->
+    <section class="section section-white menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker" data-i18n="menu.kicker">Насолоджуйся новим смаком</p>
+          <h2 id="menu-title" class="section-title" data-i18n="menu.title">Наше меню</h2>
+          <p class="section-lead" data-i18n="menu.lead">
+            Обирай класичну каву, авторські поєднання, домашні десерти або поживні сніданки, приготовані зранку.
+          </p>
+        </header>
+
+        <div class="menu-tabs-wrapper">
+          <div
+            class="menu-tablist"
+            role="tablist"
+            focusgroup="tablist nomemory"
+            aria-label="Категорії меню"
+          >
+            <button
+              type="button"
+              id="tab-coffee"
+              role="tab"
+              aria-selected="true"
+              focusgroupstart
+              data-category="coffee"
+              data-i18n="menu.tabCoffee"
+            >
+              Кава
+            </button>
+            <button
+              type="button"
+              id="tab-desserts"
+              role="tab"
+              aria-selected="false"
+              data-category="desserts"
+              data-i18n="menu.tabDesserts"
+            >
+              Десерти
+            </button>
+            <button
+              type="button"
+              id="tab-breakfast"
+              role="tab"
+              aria-selected="false"
+              data-category="breakfast"
+              data-i18n="menu.tabBreakfast"
+            >
+              Сніданки
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-panels">
+          <!-- Panel 1: Coffee -->
+          <div
+            id="panel-coffee"
+            class="menu-panel"
+            role="tabpanel"
+            aria-labelledby="tab-coffee"
+          >
+            <div class="menu-grid">
+              <article class="product-card" data-product-id="espresso">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1530798985-ca4c54a2f42a?auto=format&fit=crop&w=800&q=80"
+                    alt="Порція класичного еспресо з густою крема на блюдці"
+                    loading="lazy"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.classic">Класика</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Espresso</h3>
+                    <span class="product-price">75 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.espresso">Концентрований шот з нотами темного шоколаду, смаженого лісового горіха та карамелі.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="americano">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1566250298897-6747352c0e9c?auto=format&fit=crop&w=800&q=80"
+                    alt="Чашка ароматного чорного американо на дерев'яній поверхні"
+                    loading="lazy"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.classic">Класика</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Americano</h3>
+                    <span class="product-price">85 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.americano">М'який та глибокий чорний напій на основі подвійного еспресо з чистим післясмаком.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="cappuccino">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1769138886284-34d3d68f4ba5?auto=format&fit=crop&w=800&q=80"
+                    alt="Капучино з витонченим лате-артом у темній чашці"
+                    loading="lazy"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.hit">Хіт</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Cappuccino</h3>
+                    <span class="product-price">105 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.cappuccino">Ідеальний баланс насиченого еспресо, теплого молока та ніжної шовковистої піни.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="flat-white">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=80"
+                    alt="Флет вайт із тонкими візерунками молочної піни поруч із кавовими зернами"
+                    loading="lazy"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.specialty">Спешелті</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Flat White</h3>
+                    <span class="product-price">115 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.flatWhite">Подвійний еспресо з тонкою глянцевою молочною текстурою для тих, хто цінує виразний кавовий смак.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="latte">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1755259332196-e3dbce661ff2?auto=format&fit=crop&w=800&q=80"
+                    alt="Склянка ніжного лате поруч зі свіжим круасаном"
+                    loading="lazy"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.delicate">Ніжний</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Latte</h3>
+                    <span class="product-price">110 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.latte">Вершковий та делікатний напій з великою порцією збитого молока та м'якою кавовою основою.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="caramel-latte">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1753069490868-0b9d8b62b1b2?auto=format&fit=crop&w=800&q=80"
+                    alt="Ароматне карамельне лате у керамічній чашці"
+                    loading="lazy"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.signature">Авторське</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Caramel Latte</h3>
+                    <span class="product-price">125 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.caramelLatte">Фірмова солона карамель домашнього приготування, поєднана з теплим молоком та еспресо.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="mocha">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1513806448456-9b25163a814f?auto=format&fit=crop&w=800&q=80"
+                    alt="Теплий кавовий напій мокка біля кавомашини"
+                    loading="lazy"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.chocolate">Шоколад</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Mocha</h3>
+                    <span class="product-price">130 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.mocha">Оксамитове поєднання бельгійського темного шоколаду, еспресо та ніжної молочної піни.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 2: Desserts -->
+          <div
+            id="panel-desserts"
+            class="menu-panel"
+            role="tabpanel"
+            aria-labelledby="tab-desserts"
+            hidden="until-found"
+          >
+            <div class="menu-grid">
+              <article class="product-card" data-product-id="cheesecake">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1661349008075-62f1479f311d?auto=format&fit=crop&w=800&q=80"
+                    alt="Шматочок класичного вершкового чізкейку на тарілці"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.dessert">Десерт</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Cheesecake</h3>
+                    <span class="product-price">145 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.cheesecake">Ніжний запечений чізкейк із мадагаскарською ваніллю та хрусткою пісочною основою.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="brownie">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1586195832009-0113f8cdd6d5?auto=format&fit=crop&w=800&q=80"
+                    alt="Насичений шоколадний брауні з вологою текстурою"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.dessert">Десерт</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Chocolate Brownie</h3>
+                    <span class="product-price">135 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.brownie">Вологий шоколадний брауні з нотами еспресо та волоським горіхом, ідеальний до фільтру чи лате.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="croissant">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1691480162735-9b91238080f6?auto=format&fit=crop&w=800&q=80"
+                    alt="Свіжоспечений золотистий круасан з хрусткою скоринкою"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.pastry">Випічка</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Croissant</h3>
+                    <span class="product-price">95 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.croissant">Класичний листковий круасан на фермерському вершковому маслі з хрусткою золотистою скоринкою.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="tiramisu">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80"
+                    alt="Класичний десерт тірамісу, присипаний какао"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.italian">Італійська класика</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Tiramisu</h3>
+                    <span class="product-price">155 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.tiramisu">Повітряний крем маскарпоне, печиво савоярді, просочене нашим еспресо, та гірке какао.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 3: Breakfast -->
+          <div
+            id="panel-breakfast"
+            class="menu-panel"
+            role="tabpanel"
+            aria-labelledby="tab-breakfast"
+            hidden="until-found"
+          >
+            <div class="menu-grid">
+              <article class="product-card" data-product-id="avocado-toast">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1761027101409-fa96d88349c7?auto=format&fit=crop&w=800&q=80"
+                    alt="Авокадо-тост на ремісничому хлібі з яйцем пашот"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.breakfast">Сніданок</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Avocado Toast</h3>
+                    <span class="product-price">210 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.avocadoToast">Підсушений ремісничий хліб на заквасці, крем-авокадо, яйце пашот, мікрогрін та кунжут.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="pancakes">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1554520735-0a6b8b6ce8b7?auto=format&fit=crop&w=800&q=80"
+                    alt="Пухкі панкейки з кленовим сиропом та ягодами"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.sweet">Солодке</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Pancakes</h3>
+                    <span class="product-price">185 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.pancakes">Теплі пухкі панкейки з ванільним маскарпоне, сезонними ягодами та кленовим сиропом.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="croissant-breakfast">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1720692739658-ee952b1aebb1?auto=format&fit=crop&w=800&q=80"
+                    alt="Ранковий сніданок з круасаном та свіжою кавою"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.set">Сет</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Croissant Breakfast</h3>
+                    <span class="product-price">195 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.croissantBreakfast">Теплий вершковий круасан із ніжним скремблом, крем-сиром та міксом свіжого салату.</p>
+                </div>
+              </article>
+
+              <article class="product-card" data-product-id="granola-bowl">
+                <div class="product-media">
+                  <img
+                    src="https://images.unsplash.com/photo-1767277672167-18105701959b?auto=format&fit=crop&w=800&q=80"
+                    alt="Сніданок з гранолою, грецьким йогуртом та фруктами"
+                    loading="lazy"
+                    fetchpriority="low"
+                    width="400"
+                    height="300"
+                  >
+                  <span class="product-badge" data-i18n="badge.healthy">Здоровий вибір</span>
+                </div>
+                <div class="product-body">
+                  <div class="product-head">
+                    <h3 class="product-name">Granola Bowl</h3>
+                    <span class="product-price">175 ₴</span>
+                  </div>
+                  <p class="product-desc" data-i18n="prod.granolaBowl">Домашня запечена гранола з мигдалем, густим грецьким йогуртом, медом та свіжими фруктами.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SPECIAL FEATURE — COFFEE FINDER -->
+    <section class="section section-espresso finder-section" id="coffee-finder" aria-labelledby="finder-title">
+      <div class="container">
+        <header class="section-header section-header-light reveal">
+          <p class="section-kicker" data-i18n="finder.kicker">Персональний підбір</p>
+          <h2 id="finder-title" class="section-title" data-i18n="finder.title">Знайди свою ідеальну каву</h2>
+          <p class="section-lead" data-i18n="finder.lead">
+            Відповідай на декілька запитань, і ми підберемо напій саме для тебе.
+          </p>
+        </header>
+
+        <div class="finder-grid">
+          <form class="finder-controls reveal" id="coffee-finder-form" aria-label="Підбір кави за настроєм та смаком">
+            <fieldset class="finder-group">
+              <legend class="finder-legend" data-i18n="finder.q1">1. Який у тебе зараз настрій?</legend>
+              <div class="finder-options">
+                <label class="finder-option">
+                  <input type="radio" name="mood" value="energy" checked>
+                  <span class="option-card">
+                    <span class="option-title" data-i18n="finder.m1Title">Мені потрібна енергія</span>
+                    <span class="option-note" data-i18n="finder.m1Note">Бадьорий старт та яскравий фокус</span>
+                  </span>
+                </label>
+                <label class="finder-option">
+                  <input type="radio" name="mood" value="relax">
+                  <span class="option-card">
+                    <span class="option-title" data-i18n="finder.m2Title">Хочу розслабитись</span>
+                    <span class="option-note" data-i18n="finder.m2Note">Затишна пауза без поспіху</span>
+                  </span>
+                </label>
+                <label class="finder-option">
+                  <input type="radio" name="mood" value="sweet">
+                  <span class="option-card">
+                    <span class="option-title" data-i18n="finder.m3Title">Хочу чогось солодкого</span>
+                    <span class="option-note" data-i18n="finder.m3Note">Десертний настрій у чашці</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="finder-group">
+              <legend class="finder-legend" data-i18n="finder.q2">2. Який смак тобі ближчий?</legend>
+              <div class="finder-options">
+                <label class="finder-option">
+                  <input type="radio" name="flavor" value="creamy" checked>
+                  <span class="option-card">
+                    <span class="option-title" data-i18n="finder.f1Title">М'який та вершковий</span>
+                    <span class="option-note" data-i18n="finder.f1Note">Оксамитова молочна текстура</span>
+                  </span>
+                </label>
+                <label class="finder-option">
+                  <input type="radio" name="flavor" value="intense">
+                  <span class="option-card">
+                    <span class="option-title" data-i18n="finder.f2Title">Міцний та насичений</span>
+                    <span class="option-note" data-i18n="finder.f2Note">Виразний характер кавового зерна</span>
+                  </span>
+                </label>
+                <label class="finder-option">
+                  <input type="radio" name="flavor" value="sweet">
+                  <span class="option-card">
+                    <span class="option-title" data-i18n="finder.f3Title">Солодкий та делікатний</span>
+                    <span class="option-note" data-i18n="finder.f3Note">Карамельні або шоколадні відтінки</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </form>
+
+          <aside class="finder-result reveal" aria-live="polite" aria-label="Рекомендований напій">
+            <div class="result-card" id="finder-result-card">
+              <div class="result-media">
+                <img
+                  id="finder-img"
+                  src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=80"
+                  alt="Рекомендований напій Flat White"
+                  loading="lazy"
+                  width="520"
+                  height="380"
+                >
+                <span class="result-badge" id="finder-badge">Твій ідеальний вибір</span>
+              </div>
+              <div class="result-body">
+                <p class="result-reason" id="finder-reason">Ідеальне поєднання бадьорості та вершкової м'якості.</p>
+                <div class="result-head">
+                  <h3 class="result-name" id="finder-name">Flat White</h3>
+                  <span class="result-price" id="finder-price">115 ₴</span>
+                </div>
+                <p class="result-desc" id="finder-desc">
+                  Подвійний еспресо з тонкою глянцевою молочною текстурою для тих, хто цінує виразний кавовий смак.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  id="finder-view-menu"
+                  data-target-product="flat-white"
+                  data-i18n="finder.viewInMenu"
+                >
+                  Переглянути в меню
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: OUR STORY -->
+    <section class="section section-cream story-section" id="story" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-content reveal">
+          <p class="section-kicker" data-i18n="story.kicker">Наша історія</p>
+          <h2 id="story-title" class="section-title" data-i18n="story.title">Місце, де ранок має смак і тишу</h2>
+          <div class="thin-rule" aria-hidden="true"></div>
+          <p class="story-text" data-i18n="story.p1">
+            MORNING BREW народилася з простої ідеї: створити міську кав'ярню, куди хочеться заходити не лише за кофеїном, а за відчуттям затишку перед початком великого дня.
+          </p>
+          <p class="story-text" data-i18n="story.p2">
+            Ми почали з невеликої ростерії та кількох улюблених рецептів, а сьогодні щоранку зустрічаємо гостей ароматом свіжого еспресо, теплої випічки та щирими розмовами за дерев'яною стійкою.
+          </p>
+          <blockquote class="story-statement" data-i18n="story.quote">
+            «Якість зерна, точність ремесла та спокійна атмосфера — ось три речі, якими ми ніколи не поступаємося.»
+          </blockquote>
+        </div>
+
+        <div class="story-media reveal">
+          <div class="editorial-frame">
+            <img
+              src="assets/images/our-story.jpg"
+              alt="Бариста готує фільтр-каву в мінімалістичному теплому інтер'єрі кав'ярні MORNING BREW"
+              loading="lazy"
+              width="720"
+              height="540"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CUSTOMER REVIEWS -->
+    <section class="section section-white reviews-section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <p class="section-kicker" data-i18n="reviews.kicker">Враження гостей</p>
+          <h2 id="reviews-title" class="section-title" data-i18n="reviews.title">Що кажуть про наш ранок</h2>
+          <p class="section-note" data-i18n="reviews.note">Демонстраційні відгуки, створені для презентації концепту кав'ярні.</p>
+        </header>
+
+        <div class="testimonial-card reveal" aria-live="polite">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote class="testimonial-quote" id="review-quote">
+            Тут готують найкращий флет вайт у місті. Світлий інтер'єр, уважний бариста і теплий круасан зранку миттєво задають правильний настрій на весь день.
+          </blockquote>
+          <div class="testimonial-author">
+            <p class="author-name" id="review-author">Олена Коваленко</p>
+            <p class="author-role" id="review-role">Архітекторка • Демонстраційний відгук</p>
+          </div>
+
+          <div class="testimonial-controls" aria-label="Перемикання відгуків">
+            <button type="button" class="testimonial-dot is-active" data-review-index="0" aria-label="Відгук 1: Олена Коваленко" aria-pressed="true"></button>
+            <button type="button" class="testimonial-dot" data-review-index="1" aria-label="Відгук 2: Максим Дорошенко" aria-pressed="false"></button>
+            <button type="button" class="testimonial-dot" data-review-index="2" aria-label="Відгук 3: Ірина Савченко" aria-pressed="false"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: NEWSLETTER -->
+    <section class="section section-latte newsletter-section" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="container newsletter-box reveal">
+        <div class="newsletter-copy">
+          <p class="section-kicker" data-i18n="news.kicker">Кавова спільнота</p>
+          <h2 id="newsletter-title" class="section-title" data-i18n="news.title">Залишайся в курсі наших новин.</h2>
+          <p class="section-lead" data-i18n="news.lead">
+            Отримуй новини, сезонні пропозиції та приємні кавові новинки.
+          </p>
+        </div>
+
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <div class="newsletter-field">
+            <label class="visually-hidden" for="newsletter-email" data-i18n="news.label">Електронна пошта</label>
+            <span id="newsletter-hint" class="newsletter-hint" data-i18n="news.hint">Формат: you@example.com</span>
+            <div class="newsletter-input-row">
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Введи свій email"
+                data-i18n-placeholder="news.placeholder"
+                required
+                autocomplete="email"
+                aria-describedby="newsletter-hint"
+                data-error="newsletter-error"
+              >
+              <button type="submit" class="btn btn-primary" data-i18n="news.submit">Підписатися</button>
+            </div>
+            <p id="newsletter-error" class="form-feedback form-error" role="alert">
+              <span role="img" aria-label="Error">!</span> <span data-i18n="news.error">Будь ласка, введи коректну адресу електронної пошти (наприклад, name@example.com).</span>
+            </p>
+            <p id="newsletter-success" class="form-feedback form-success" role="status" hidden data-i18n="news.success">
+              Дякуємо! Ти підписався на новини MORNING BREW. Слідкуй за ранковими оновленнями!
+            </p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 9: FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="site-logo footer-logo" href="#hero">
+          <svg class="logo-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M14 6.5C10.5 9.5 10.5 18.5 14 21.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M14 6.5C17.5 9.5 17.5 18.5 14 21.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">MORNING BREW</span>
+        </a>
+        <p class="footer-desc" data-i18n="footer.desc">
+          Вигадана спешелті кав'ярня, створена як демонстраційний бренд. Кожен ранок заслуговує на кращу каву.
+        </p>
+        <div class="footer-social" aria-label="Соціальні мережі">
+          <a href="#newsletter" aria-label="Instagram" data-social="Instagram">Instagram</a>
+          <a href="#newsletter" aria-label="Facebook" data-social="Facebook">Facebook</a>
+          <a href="#newsletter" aria-label="Telegram" data-social="Telegram">Telegram</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="footer.navHeading">Навігація</h3>
+        <ul class="footer-links">
+          <li><a href="#hero" data-i18n="nav.home">Головна</a></li>
+          <li><a href="#discover" data-i18n="nav.about">Про нас</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Меню</a></li>
+          <li><a href="#coffee-finder" data-i18n="footer.finderLink">Підбір кави</a></li>
+          <li><a href="#story" data-i18n="nav.story">Наша історія</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="footer.hoursHeading">Години роботи</h3>
+        <ul class="footer-hours">
+          <li><span data-i18n="footer.weekdays">Пн – Пт</span><span>07:30 – 21:00</span></li>
+          <li><span data-i18n="footer.sat">Субота</span><span>08:30 – 22:00</span></li>
+          <li><span data-i18n="footer.sun">Неділя</span><span>08:30 – 21:00</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="footer.contactHeading">Демо-контакти</h3>
+        <ul class="footer-contact">
+          <li data-i18n="footer.address">вул. Демонстраційна, 12 (умовна адреса)</li>
+          <li><a href="tel:+380001234567">+38 (000) 123-45-67</a></li>
+          <li><a href="mailto:hello@morningbrew.example">hello@morningbrew.example</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 MORNING BREW. Вигаданий демонстраційний проєкт.</p>
+      <p class="footer-slogan">Every morning deserves a better coffee.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

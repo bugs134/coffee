@@ -1,0 +1,9 @@
+{
+  "name": "morning-brew",
+  "version": "1.0.0",
+  "description": "MORNING BREW — Premium Specialty Coffee House Website",
+  "private": true,
+  "scripts": {
+    "dev": "node -e \"const http=require('http'),fs=require('fs'),path=require('path');const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.webp':'image/webp'};const port=8095;http.createServer((req,res)=>{const clean=req.url.split('?')[0];let file=path.join(process.cwd(),clean==='/'?'index.html':clean);if(!fs.existsSync(file)||fs.statSync(file).isDirectory())file=path.join(process.cwd(),'index.html');const ext=path.extname(file).toLowerCase();res.writeHead(200,{'Content-Type':mime[ext]||'application/octet-stream'});fs.createReadStream(file).pipe(res);}).listen(port,()=>console.log('MORNING BREW running at http://localhost:'+port));\""
+  }
+}
